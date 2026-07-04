@@ -1,0 +1,116 @@
+# ==========================================================
+# Rio Terminal 配置文件
+# 主题: Tokyo Night
+# 官方文档: https://rioterm.com/zh-hans/docs/config
+# ==========================================================
+
+# ---------- 全局配置（必须放在所有 [section] 之前）----------
+# 主题（Rio 会从 themes 目录查找对应文件）
+# theme = "TokyoNight"
+# theme = "TokyoNight Day"
+# theme = "TokyoNight Moon"
+# theme = "TokyoNight Night"
+theme = "TokyoNight Storm"
+
+# 选中文字后自动复制到剪贴板（顶层选项，必须在任何 [section] 之前）
+copy-on-select = true
+
+# 退出前确认
+confirm-before-quit = true
+
+# 回滚历史行数（注意：是 scrollback-history-limit，不是 scrollback-lines）
+scrollback-history-limit = 10000
+
+# 窗口内边距（CSS-like 语法，不是 window-padding-x/y）
+# [10] 表示四周 10px；[10, 5] 表示上下10、左右5
+padding = [8, 8]
+
+# ---------- 光标配置（注意：用 [cursor] 表，不是顶层 cursor = "block"）----------
+[cursor]
+# 光标形状: 'block' | 'underline' | 'beam'（注意是 beam，不是 bar）
+shape = 'block'
+# 是否闪烁（默认 false）
+blinking = true
+# 闪烁间隔，单位 ms，范围 350-1200
+blinking-interval = 800
+
+# ---------- 字体配置 ----------
+[fonts]
+size = 13.0
+# OpenType 字体特性（如连字）
+features = ["ss02", "ss03"]
+# 使用内置绘制系统渲染 box drawing 等字符
+use-drawable-chars = true
+# 找不到字体时是否禁用警告
+disable-warnings-not-found = true
+
+# 主字体族（会覆盖所有字体槽位的 family）
+family = "JetBrainsMono Nerd Font"
+
+# 各字重子表
+[fonts.regular]
+family = "JetBrainsMono Nerd Font"
+style = "default"
+
+[fonts.bold]
+family = "JetBrainsMono Nerd Font"
+style = "bold"
+
+[fonts.italic]
+family = "JetBrainsMono Nerd Font"
+style = "italic"
+
+[fonts.bold-italic]
+family = "JetBrainsMono Nerd Font"
+style = "bold-italic"
+
+# ---------- 窗口配置（背景透明度在这里，不是 background-opacity）----------
+[window]
+# 窗口背景透明度（默认 1.0）
+opacity = 1.0
+# 是否对带显式背景色的单元格也应用透明度（默认 false）
+opacity-cells = false
+# 背景模糊（改此项需重启 Rio）
+blur = false
+# 初始窗口尺寸
+width = 1024
+height = 768
+# 窗口模式: Windowed | Maximized | Fullscreen
+mode = "Windowed"
+# 窗口装饰
+decorations = "Enabled"
+
+# ---------- 导航/标签页配置 ----------
+[navigation]
+# 导航模式: Tab | NativeTab(仅macOS) | Plain
+mode = "Tab"
+# 启用分屏功能
+use-split = true
+# 只有一个标签时隐藏导航栏
+hide-if-single = true
+# 非聚焦分屏的不透明度（0.15-1.0）
+unfocused-split-opacity = 0.7
+
+# ---------- 面板（分屏）配置 ----------
+[panel]
+# 面板内边距
+padding = [5]
+# 分屏间距
+row-gap = 0
+column-gap = 0
+# 面板边框宽度
+border-width = 2.0
+# 面板圆角
+border-radius = 0.0
+
+# ---------- 键盘配置 ----------
+[keyboard]
+# 禁用 ALT 控制序列（macOS 下默认 true 以模拟 Terminal.app）
+disable-ctlseqs-alt = false
+# IME 光标定位（中文/日文输入法光标跟随，默认 true）
+ime-cursor-positioning = true
+
+# ---------- 编辑器配置（用 Ctrl+Shift+, 打开配置文件时调用）----------
+[editor]
+program = "code"
+args = []
